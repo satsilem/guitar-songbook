@@ -1,0 +1,109 @@
+{
+ "version": 1,
+ "songs": [
+  {
+   "id": "3b42f465-9ca4-4573-91bf-6e0b9601b04f",
+   "title": "Amazing Grace",
+   "artist": "John Newton",
+   "body": "{start_of_verse: Verse 1}\nA[G]mazing [G7]grace! (how [C]sweet the [G]sound!)\nThat saved a [Em]wretch like [D7]me!\nI [G]once was [G7]lost, but [C]now am [G]found,\nWas [Em]blind, but [D7]now I [G]see.\n{end_of_verse}\n\n{start_of_verse: Verse 2}\n'Twas [G]grace that [G7]taught my [C]heart to [G]fear,\nAnd grace my [Em]fears re[D7]lieved;\nHow [G]precious [G7]did that [C]grace ap[G]pear\nThe [Em]hour I [D7]first be[G]lieved!\n{end_of_verse}\n\n{start_of_verse: Verse 3}\nThrough [G]many [G7]dangers, [C]toils, and [G]snares,\nI have al[Em]ready [D7]come;\n'Tis [G]grace has [G7]brought me [C]safe thus [G]far,\nAnd [Em]grace will [D7]lead me [G]home.\n{end_of_verse}\n\n{start_of_verse: Verse 4}\nThe [G]Lord has [G7]promised [C]good to [G]me,\nHis word my [Em]hope se[D7]cures;\nHe [G]will my [G7]shield and [C]portion [G]be\nAs [Em]long as [D7]life en[G]dures.\n{end_of_verse}",
+   "original_key": "G",
+   "capo": 0,
+   "time_signature": "3/4",
+   "tempo_bpm": 80,
+   "tags": [
+    "hymn",
+    "beginner"
+   ],
+   "source_url": "https://en.wikisource.org/wiki/Olney_Hymns_(1840)/Book_1/Hymn_41",
+   "copyright_status": "public_domain",
+   "notes": "",
+   "play_transpose": 0,
+   "play_capo": 0,
+   "created_at": "2026-12-25T11:22:42.351952Z",
+   "updated_at": "2026-12-25T11:22:42.351952Z"
+  },
+  {
+   "id": "b75bae7c-15a5-4690-8d53-9de1dac042b3",
+   "title": "Auld Lang Syne",
+   "artist": "Robert Burns",
+   "body": "{start_of_verse: Verse 1}\nShould [D]auld acquaintance [A7]be forgot,\nAnd [D]never [D/F#]brought to [G]mind?\nShould [D]auld acquaintance [A7]be forgot,\nAnd [Bm]auld [A7]lang [D]syne?\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nFor [D]auld lang [A7]syne, my jo,\nFor [D]auld [D/F#]lang [G]syne,\nWe'll [D]tak' a cup o' [A7]kindness yet,\nFor [Bm]auld [A7]lang [D]syne.\n{end_of_chorus}\n\n{start_of_verse: Verse 5}\nAnd [D]there's a hand, my [A7]trusty fiere!\nAnd [D]gie's a [D/F#]hand o' [G]thine!\nAnd we'll [D]tak' a right gude-[A7]willie waught,\nFor [Bm]auld [A7]lang [D]syne.\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nFor [D]auld lang [A7]syne, my jo,\nFor [D]auld [D/F#]lang [G]syne,\nWe'll [D]tak' a cup o' [A7]kindness yet,\nFor [Bm]auld [A7]lang [D]syne.\n{end_of_chorus}",
+   "original_key": "D",
+   "capo": 0,
+   "time_signature": "4/4",
+   "tempo_bpm": 90,
+   "tags": [
+    "traditional",
+    "new year"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne",
+   "copyright_status": "public_domain",
+   "notes": "",
+   "play_transpose": 0,
+   "play_capo": 0,
+   "created_at": "2026-12-25T11:22:42.357015Z",
+   "updated_at": "2026-12-25T11:22:42.357015Z"
+  },
+  {
+   "id": "60d4bac7-952b-42f4-bfe7-09359340ea1c",
+   "title": "Danny Boy",
+   "artist": "Frederic Weatherly",
+   "body": "{start_of_verse: Verse 1}\nOh, Danny [C]Boy, the [C7]pipes, the pipes are [F]calling [Fm]\nFrom glen to [C]glen, and [Am]down the mountain [D7]side, [G7]\nThe summer's [C]gone, and [C7]all the roses [F]falling, [Fm]\nIt's you, it's [C]you must [G7]go and I must [C]bide.\nBut come ye [Am]back when [F]summer's in the [C]meadow,\nOr when the [Am]valley's [F]hushed and white with [G7]snow,\nIt's I'll be [F]here in sunshine or in [C]shadow,\nOh, Danny [C]Boy, oh [G7]Danny Boy, I love you [C]so!\n{end_of_verse}\n\n{start_of_verse: Verse 2}\nBut when ye [C]come, and [C7]all the flowers are [F]dying, [Fm]\nIf I am [C]dead, as [Am]dead I well may [D7]be, [G7]\nYe'll come and [C]find the [C7]place where I am [F]lying, [Fm]\nAnd kneel and [C]say an [G7]Ave there for [C]me;\nAnd I shall [Am]hear, though [F]soft you tread a[C]bove me,\nAnd all my [Am]grave will [F]warmer, sweeter [G7]be,\nFor you will [F]bend and tell me that you [C]love me,\nAnd I shall [C]sleep in [G7]peace until you come to [C]me!\n{end_of_verse}",
+   "original_key": "C",
+   "capo": 0,
+   "time_signature": "4/4",
+   "tempo_bpm": 70,
+   "tags": [
+    "irish",
+    "ballad"
+   ],
+   "source_url": "https://en.wikisource.org/wiki/Danny_Boy",
+   "copyright_status": "public_domain",
+   "notes": "",
+   "play_transpose": 0,
+   "play_capo": 0,
+   "created_at": "2026-12-25T11:22:42.358996Z",
+   "updated_at": "2026-12-25T11:22:42.358996Z"
+  },
+  {
+   "id": "35153f9a-0f71-492b-ac2e-bdc9897907be",
+   "title": "Greensleeves",
+   "artist": "Traditional",
+   "body": "{start_of_verse: Verse 1}\nA[Am]las, my love, ye [G]do me wrong,\nTo [F]cast me off dis[E7]courteously:\nAnd [Am]I have loved you [G]so long,\nDe[F]lighting [E7]in your [Am]company.\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[C]Greensleeves was [G]all my joy,\n[Am]Greensleeves was [E7]my delight:\n[C]Greensleeves was my [G]heart of gold,\nAnd [Am]who but [E7]Lady [Am]Greensleeves.\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\nI [Am]have been ready [G]at your hand,\nTo [F]grant whatever [E7]you would crave.\nI [Am]have both waged [G]life and land,\nYour [F]love and [E7]good will [Am]for to have.\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[C]Greensleeves was [G]all my joy,\n[Am]Greensleeves was [E7]my delight:\n[C]Greensleeves was my [G]heart of gold,\nAnd [Am]who but [E7]Lady [Am]Greensleeves.\n{end_of_chorus}\n\n{start_of_verse: Verse 3}\nI [Am]bought thee kerchers [G]to thy head,\nThat [F]were wrought fine and [E7]gallantly:\nI [Am]kept thee both at [G]board and bed,\nWhich [F]cost my [E7]purse well [Am]favouredly.\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[C]Greensleeves was [G]all my joy,\n[Am]Greensleeves was [E7]my delight:\n[C]Greensleeves was my [G]heart of gold,\nAnd [Am]who but [E7]Lady [Am]Greensleeves.\n{end_of_chorus}",
+   "original_key": "Am",
+   "capo": 0,
+   "time_signature": "6/8",
+   "tempo_bpm": 60,
+   "tags": [
+    "traditional"
+   ],
+   "source_url": "https://en.wikisource.org/wiki/A_Handful_of_Pleasant_Delights/A_new_Courtly_Sonet,_of_the_Lady_Greensleeues",
+   "copyright_status": "public_domain",
+   "notes": "",
+   "play_transpose": 0,
+   "play_capo": 0,
+   "created_at": "2026-12-25T11:22:42.360450Z",
+   "updated_at": "2026-12-25T11:22:42.360450Z"
+  },
+  {
+   "id": "7ff3e70b-058d-4a89-9e97-b7cf41ec3d6e",
+   "title": "Silent Night",
+   "artist": "Franz Xaver Gruber, Joseph Mohr",
+   "body": "{start_of_verse: Verse 1}\n[G]Silent night! Holy night!\n[D7]All is calm, [G]all is bright\n[C]Round yon Virgin [G]Mother and Child,\n[C]Holy infant so [G]tender and mild,\n[D7]Sleep in Heavenly [G]peace!\nSleep in [D7]Heavenly [G]peace!\n{end_of_verse}\n\n{start_of_verse: Verse 2}\n[G]Silent night! Holy night!\n[D7]Shepherds quake [G]at the sight;\n[C]Glories stream from [G]Heaven afar,\n[C]Heavenly hosts sing [G]Alleluia,\n[D7]Christ, the Saviour, is [G]born!\nChrist, the [D7]Saviour, is [G]born!\n{end_of_verse}\n\n{start_of_verse: Verse 3}\n[G]Silent night! Holy night!\n[D7]Son of God, [G]Love's pure light\n[C]Radiant, beams from [G]Thy Holy face,\n[C]With the dawn of re[G]deeming grace,\n[D7]Jesus, Lord at Thy [G]birth,\nJesus, [D7]Lord at Thy [G]birth.\n{end_of_verse}",
+   "original_key": "G",
+   "capo": 3,
+   "time_signature": "6/8",
+   "tempo_bpm": 50,
+   "tags": [
+    "christmas",
+    "beginner"
+   ],
+   "source_url": "https://en.wikisource.org/wiki/Silent_Night_(unsourced)",
+   "copyright_status": "public_domain",
+   "notes": "",
+   "play_transpose": 0,
+   "play_capo": 3,
+   "created_at": "2026-12-25T11:22:42.361657Z",
+   "updated_at": "2026-12-25T11:22:42.361657Z"
+  }
+ ]
+}

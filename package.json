@@ -1,0 +1,42 @@
+{
+  "name": "guitar-songbook",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev -p 3300",
+    "build": "next build",
+    "start": "next start -p 3300",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test:unit": "node --experimental-strip-types --no-warnings --test tests/unit/*.test.ts",
+    "e2e": "playwright test",
+    "e2e:fast": "scripts/e2e-parallel.sh",
+    "db:migrate": "node --env-file=.env.local scripts/migrate.mjs",
+    "db:seed": "node --env-file=.env.local --experimental-strip-types --no-warnings scripts/seed.mts",
+    "lyrics:check": "node --experimental-strip-types --no-warnings scripts/lrclib-check.mts",
+    "set-pin": "node --env-file=.env.local --experimental-strip-types --no-warnings scripts/set-pin.mts"
+  },
+  "dependencies": {
+    "@node-rs/argon2": "^2.2.2",
+    "@vercel/functions": "^4.0.8",
+    "better-auth": "^1.7.32",
+    "next": "16.5.3",
+    "pg": "^8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}

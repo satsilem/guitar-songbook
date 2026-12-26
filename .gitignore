@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.next-e2e/
+.tmp/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+!.env.example
+certificates/
+*.pem
+test-results/
+playwright-report/
+.vercel
+.DS_Store

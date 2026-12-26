@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:18-alpine
+    container_name: gsa-db # scripts/e2e-parallel.sh uses this name
+    environment:
+      POSTGRES_USER: gsa
+      POSTGRES_PASSWORD: gsa
+      POSTGRES_DB: gsa
+    ports: ["127.0.0.1:55532:5432"]
+    volumes: ["data:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "gsa"]
+      interval: 2s
+      retries: 30
+volumes:
+  data:

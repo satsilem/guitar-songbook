@@ -1,0 +1,183 @@
+@import "tailwindcss";
+@import "./pages.css";
+@import "./print.css";
+
+@theme {
+  --color-stage: #14110f;
+  --color-panel: #211c18;
+  --color-line: #40372f;
+  --color-ink: #f3ece2;
+  --color-dim: #b9ab9b;
+  --color-chord: #ffb547;
+  --color-capo: #6fd6ea;
+  --color-alert: #ff9d8a;
+  --font-sans: var(--font-commissioner), system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-stage);
+  color: var(--color-ink);
+  overflow-wrap: break-word;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-chord);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .button {
+    @apply inline-flex min-h-12 min-w-12 cursor-pointer touch-manipulation items-center justify-center rounded-lg border border-line bg-panel px-4 font-semibold select-none;
+  }
+  .button[aria-disabled="true"],
+  .button:disabled {
+    @apply cursor-default opacity-40;
+  }
+  .button-main {
+    @apply border-chord bg-chord text-stage;
+  }
+  /* Where the capo goes, seen from across the room. */
+  .capo {
+    @apply rounded-md bg-capo px-1.5 font-bold whitespace-nowrap text-stage;
+  }
+  .field {
+    @apply block min-h-12 w-full rounded-lg border border-line bg-panel px-3 py-2 text-base text-ink;
+  }
+  .label {
+    @apply mb-1 block text-sm font-semibold text-dim;
+  }
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgb(0 0 0 / 0.7);
+}
+/* The song stays readable behind a settings panel, so a change shows at once. */
+.sheet::backdrop {
+  background: rgb(0 0 0 / 0.25);
+}
+
+/* The song. A line is a row of words; a word is a row of parts, each a chord above its
+   syllable. Words wrap, parts never separate, so a chord cannot leave its syllable. */
+.song-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  margin-block-end: 0.35em;
+  line-height: 1.3;
+}
+.song-line:empty {
+  block-size: 0.8em;
+}
+.song-word {
+  display: inline-flex;
+  max-inline-size: 100%;
+}
+.song-part {
+  display: flex;
+  flex-direction: column;
+  white-space: pre;
+}
+.song-chord,
+.song-no-chord,
+.song-text {
+  min-block-size: 1.3em;
+}
+.song-chord {
+  color: var(--color-chord);
+  font-weight: 700;
+}
+/* While playing, a chord opens its diagram, so it takes taps a little outside its letters. */
+.song-play .song-chord:not([data-silent]) {
+  position: relative;
+  cursor: pointer;
+}
+.song-play .song-chord:not([data-silent])::after {
+  content: "";
+  position: absolute;
+  inset: -0.4em -0.4em 0;
+}
+.song-chord[data-easier] {
+  text-decoration: underline dotted;
+  text-underline-offset: 0.2em;
+}
+.song-chord[data-unknown] {
+  text-decoration: underline wavy;
+  text-underline-offset: 0.2em;
+}
+
+/* Placing chords by tapping. A finger needs 24 by 44 px, so the parts of a word stand a little apart. */
+.place-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  column-gap: 0.5rem;
+  min-block-size: 1rem;
+  font-size: 1.25rem;
+}
+.place-word {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  max-inline-size: 100%;
+}
+.place-part {
+  display: flex;
+  flex-direction: column;
+}
+:is(.place-piece, .place-chord, .place-end) {
+  display: grid;
+  align-content: center;
+  min-inline-size: 1.5rem;
+  min-block-size: 2.75rem;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  white-space: pre;
+}
+.place-piece {
+  border-block-end: 2px solid var(--color-line);
+  /* A gap in the underline shows where the next piece starts. */
+  border-inline-end: 3px solid transparent;
+  background-clip: padding-box;
+}
+/* Under a chord after the last word, so it stands as high as the others. */
+.place-gap {
+  min-block-size: 2.75rem;
+}
+.place-chord {
+  justify-items: center;
+  align-content: end;
+  padding-inline: 0.25rem;
+  border-radius: 0.375rem;
+  color: var(--color-chord);
+  font-weight: 700;
+}
+.place-chord[aria-pressed="true"] {
+  background: var(--color-chord);
+  color: var(--color-stage);
+}
+.place-end {
+  justify-items: center;
+  min-inline-size: 2.75rem;
+  color: var(--color-dim);
+}
+:is(.place-chord, .place-bar button)[data-unknown] {
+  text-decoration: underline wavy;
+  text-underline-offset: 0.2em;
+}
+/* The arrow keys are on this one. */
+.place-song:focus-visible {
+  outline-offset: -3px;
+}
+.place-song:focus-visible [data-cursor] {
+  outline: 2px solid var(--color-chord);
+}

@@ -1,0 +1,30 @@
+/* The song as pages of two columns, side by side. Swiping is the browser's own scrolling.
+   The gap is twice the side padding, so a page is exactly as wide as the box. */
+.song-pages {
+  --side: 1.5rem;
+  position: relative;
+  block-size: 100dvh;
+  columns: 2;
+  column-gap: calc(2 * var(--side));
+  column-fill: auto;
+  /* The strip at the bottom holds the two buttons that stay when the bar is hidden. */
+  padding: 0.75rem var(--side) 4rem;
+  overflow: auto hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+}
+.song-pages :is(.song-line, h1, h2, nav) {
+  break-inside: avoid;
+}
+.song-pages h2 {
+  break-after: avoid;
+}
+/* One per page: where a swipe comes to rest. It also gives the last page its full width. */
+.page-stop {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: calc(var(--page) * 100%);
+  inline-size: 100%;
+  pointer-events: none;
+  scroll-snap-align: start;
+}

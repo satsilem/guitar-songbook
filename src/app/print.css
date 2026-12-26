@@ -1,0 +1,113 @@
+/* The printed sheet. The page around it is dark; the sheet is white on screen too, so what is
+   seen is what comes out. */
+@page {
+  size: A4;
+  margin: 15mm;
+  @bottom-center {
+    content: counter(page) " / " counter(pages);
+    font: 9pt sans-serif;
+  }
+}
+
+.paper {
+  --color-stage: #fff;
+  --color-panel: #fff;
+  --color-line: #999;
+  --color-ink: #000;
+  --color-dim: #444;
+  --color-chord: #000;
+  color-scheme: light;
+  max-inline-size: 210mm;
+  margin-inline: auto;
+  padding: clamp(1rem, 5vw, 15mm);
+  background: var(--color-stage);
+  color: var(--color-ink);
+  font-size: 12pt;
+}
+.paper .song-chord:is([data-easier], [data-unknown]) {
+  text-decoration: none;
+}
+/* Closer than on screen, where fingers and glances need the room: most songs fit one page. */
+.paper .song-line {
+  margin-block-end: 0.1em;
+  padding-block-end: 0.17em; /* room for the tails of g and y, or the end of a column cuts them */
+  line-height: 1.1;
+}
+.paper :is(.song-chord, .song-no-chord, .song-text) {
+  min-block-size: 1.1em;
+}
+.paper .sheet-body section {
+  margin-block-end: 0.8em;
+}
+/* A word wider than the sheet breaks between its chords, then at the edge; every other word stays whole. */
+.paper .song-word {
+  flex-wrap: wrap;
+}
+.paper .song-part {
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  min-inline-size: 0;
+}
+
+.sheet-song + .sheet-song {
+  margin-block-start: 3rem;
+}
+.sheet-chords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1mm 3mm;
+  margin-block-start: 2mm;
+}
+.sheet-chords li {
+  inline-size: 22mm;
+}
+.sheet-body {
+  margin-block-start: 3mm;
+}
+
+/* A chord never leaves its words, a label never its first line, a title never its song. */
+.sheet-head,
+.sheet-chords,
+.paper :is(.song-line, h2) {
+  break-inside: avoid;
+}
+.sheet-head,
+.sheet-chords,
+.paper h2 {
+  break-after: avoid;
+}
+
+/* Firefox and Safari leave a label alone at the foot of a page all the same. This makes its box as
+   tall as its first line, without taking the room. */
+.paper h2::after {
+  content: "";
+  display: block;
+  block-size: 3.5em;
+  margin-block-end: -3.5em;
+}
+
+/* A phone shows one column whatever is chosen: two would not fit. The paper has both. */
+@media print, (min-width: 48rem) {
+  .sheet-body[data-columns="2"] {
+    columns: 2;
+    column-gap: 10mm;
+    font-size: 11pt;
+  }
+}
+
+@media print {
+  :root:has(.paper) {
+    color-scheme: light;
+  }
+  body:has(.paper) {
+    background: #fff;
+  }
+  .paper {
+    max-inline-size: none;
+    padding: 0;
+  }
+  .sheet-song + .sheet-song {
+    margin-block-start: 0;
+    break-before: page;
+  }
+}
