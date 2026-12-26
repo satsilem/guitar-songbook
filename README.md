@@ -1,11 +1,15 @@
 # Guitar Songbook
 
+![Guitar Songbook: chords above the words, in any key, while you play](docs/cover.png)
+
 A private songbook for guitar lessons, made for a phone or a tablet. Each chord stands above its syllable, and the key
 and the capo change while you play.
 
-| Songs | Playing | Circle of fifths |
+| Songs | Playing | Chord diagrams |
 |---|---|---|
-| ![The song list on a phone, with search and filters](docs/songs.png) | ![A song on a phone, with chords above the words and controls for key and capo](docs/play.png) | ![The circle of fifths on a phone](docs/circle.png) |
+| ![The song list on a phone, with search and filters](docs/songs.png) | ![A song on a phone, with chords above the words and controls for key and capo](docs/play.png) | ![The chords of a song, each with its finger drawing](docs/diagrams.png) |
+| **Placing chords** | **Progressions** | **Circle of fifths** |
+| ![Placing a chord by tapping a syllable](docs/place.png) | ![A four-chord progression in G, with key and tempo](docs/practice.png) | ![The circle of fifths, with G chosen](docs/circle.png) |
 
 > I made this for my own lessons and share it as it is, without support. Fork it and change what you like.
 
